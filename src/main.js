@@ -182,4 +182,5 @@ async function start() {
   }
 }
 
-start();
+if (location.pathname.replace(/\/$/, '') === '/admin') import('./admin.js');
+else start();
